@@ -20,7 +20,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: 'Run nohttp'
-        uses: jbangdev/jbang-action@8cf271733fc478c97378f5a5b063be389ba443a6 # v0.144.0
+        uses: jbangdev/jbang-action@d075922cbe5c73ac833283e8231618131dafd2d2 # v0.145.0
         with:
           script: io.spring.nohttp:nohttp-cli:0.0.9
           scriptargs: "-D=\\.git -D=build -D=target -D=apache-ant-.+ -F=maven-wrapper\\.properties -F=mvnw\\.cmd -Fmvnw -FMODULE.bazel.lock"
