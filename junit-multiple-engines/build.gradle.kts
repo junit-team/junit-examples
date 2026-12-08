@@ -62,7 +62,7 @@ dependencies {
     testImplementation("org.spockframework:spock-core:2.5-groovy-6.0") {
         because("allows Spock specifications to run")
     }
-    testImplementation(platform("org.apache.groovy:groovy-bom:6.0.0")) {
+    testImplementation(platform("org.apache.groovy:groovy-bom:6.0.1")) {
         because("use latest 4.x version of Groovy for maximum compatibility with new JDKs")
     }
 
