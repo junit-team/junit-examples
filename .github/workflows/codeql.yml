@@ -38,7 +38,7 @@ jobs:
         with:
           java-version: 25
           distribution: liberica
-      - uses: sbt/setup-sbt@95665340d6dfc3a033181b5434050fc8f64a0fa3 # v1.6.0
+      - uses: sbt/setup-sbt@9491e4c02f17d1c7117b88ca1d882a6eb61c1895 # v1.6.1
       - name: Initialize CodeQL
         uses: github/codeql-action/init@536ab0cf61cdc964bbc218ac93b5274e7c297b2c # v4.39.7
         with:
