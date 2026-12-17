@@ -42,6 +42,13 @@
       ],
       datasourceTemplate: 'gradle-plugin',
       depNameTemplate: 'com.gradle.common-custom-user-data-gradle-plugin',
-    }
+    },
+    {
+      customType: 'regex',
+      managerFilePatterns: ['/^\\.github/workflows/.+\\.ya?ml$/'],
+      matchStrings: [
+        '# renovate: datasource=(?<datasource>\\S+)\\s+script: (?<depName>\\S+):(?<currentValue>[^:\\s]+)',
+      ],
+    },
   ],
 }
