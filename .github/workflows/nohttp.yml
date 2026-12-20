@@ -23,5 +23,5 @@ jobs:
         uses: jbangdev/jbang-action@d075922cbe5c73ac833283e8231618131dafd2d2 # v0.145.0
         with:
           # renovate: datasource=maven
-          script: io.spring.nohttp:nohttp-cli:0.0.9
+          script: io.spring.nohttp:nohttp-cli:0.0.11
           scriptargs: "-D=\\.git -D=build -D=target -D=apache-ant-.+ -F=maven-wrapper\\.properties -F=mvnw\\.cmd -Fmvnw -FMODULE.bazel.lock"
